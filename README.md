@@ -21,7 +21,8 @@ This implementation builds the core components manually without using pretrained
 - GPU acceleration using CUDA
 - Optimized execution using torch.compile
 
----
+```
+
 ## Model Architecture
 
 The model follows a decoder-only Transformer architecture similar to GPT:
@@ -49,7 +50,7 @@ Linear Projection Layer
         │
         ▼
 Output Probabilities (Next Character Prediction)
----
+```
 
 ## Training Details
 
@@ -142,6 +143,6 @@ gpt-from-scratch-pytorch/
 
 GitHub: https://github.com/Nikk118
 
-```
+
 
 
